@@ -1,5 +1,5 @@
 function getWeather() {
-  const apikey = `6dbe09a4814d4c5539fe72d597473dc6`;
+  const apikey = config.apiKey ;
   const city = document.getElementById("city").value;
   if (!city) {
     alert("Please enter a city");
